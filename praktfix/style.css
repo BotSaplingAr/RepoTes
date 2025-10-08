@@ -1,0 +1,80 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Poppins", "Segoe UI", Arial, sans-serif;
+  color: #f5f7fa;
+  line-height: 1.7;
+  padding: 20px;
+  background: linear-gradient(135deg, #0d1b2a, #1b263b, #415a77);
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+
+.site-header {
+  background: linear-gradient(90deg, #1b263b, #415a77);
+  color: #f5f7fa;
+  padding: 18px 28px;
+  border-radius: 14px;
+  margin-bottom: 24px;
+  text-align: center;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
+}
+
+.site-title {
+  font-family: "Baloo 2", cursive;
+  font-size: 26px;
+  letter-spacing: 0.8px;
+}
+
+.container {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  padding: 32px;
+  max-width: 850px;
+  margin: 0 auto 30px auto;
+  box-shadow: 0 6px 30px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(10px);
+}
+
+h2 {
+  color: #a5d8ff;
+  margin-bottom: 10px;
+  font-size: 22px;
+}
+
+p {
+  margin-bottom: 14px;
+  font-size: 16px;
+}
+
+.highlight {
+  font-weight: 600;
+  color: #74c0fc;
+}
+
+ul {
+  margin-left: 25px;
+  list-style-type: disc;
+  font-size: 16px;
+  color: #f5f7fa;
+}
+
+.mono {
+  font-family: "Courier New", monospace;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 4px 8px;
+  border-radius: 6px;
+  color: #e0e6ed;
+}
+
+.site-footer {
+  text-align: center;
+  color: #ced4da;
+  font-size: 14px;
+  margin-top: 30px;
+  opacity: 0.8;
+}
